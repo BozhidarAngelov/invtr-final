@@ -12,9 +12,7 @@
           <button class="export-btn" @click="exportReport('CSV')" :disabled="exporting">
             {{ exporting === 'CSV' ? '...' : '⬇ CSV' }}
           </button>
-          <button class="export-btn" @click="exportReport('XLSX')" :disabled="exporting">
-            {{ exporting === 'XLSX' ? '...' : '⬇ XLSX' }}
-          </button>
+
         </div>
       </div>
     </div>
